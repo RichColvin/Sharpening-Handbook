@@ -1,0 +1,90 @@
+<!-- ################################################### -->
+<!-- HTML5 Compliant                                     -->
+<!-- ################################################### -->
+
+<!-- ################################################### -->
+<!-- DOCUMENT NOTES                                      -->
+<!--                                                     -->
+<!-- This include file shows how presenting a single-    -->
+<!-- bevelled edge at an angle to the cut (slicing)      -->
+<!-- reduces its effective angle.  Chart, formula and    -->
+<!-- table.  See include-SkewEffectiveAngle.html for     -->
+<!-- the double-bevel (included angle) version.          -->
+<!--                                                     -->
+<!-- 2026-12-13 - R. Colvin - initial file               -->
+<!-- ################################################### -->
+
+<h3 style="margin-bottom: 0;">Presentation Angle and Effective Angle</h3>
+<p style="margin-top: 0;">When the tool's edge meets the wood at an angle instead of square to the direction of cut, the wood experiences a thinner wedge than the angle ground on the tool.  The more the edge is skewed to the cut, the lower the effective angle.  Therefore, a tool with a skew angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&gamma;</b></span>) will effectively have a smaller edge angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&alpha;</b></span>) when the tool is presented to the wood straight on.  In that case the presentation angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&phi;</b></span>) equals the skew angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&gamma;</b></span>), but it will change as the tool is swung to suit the cut.</p>
+<p>Each line on the chart is one edge angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&alpha;</b></span>, single bevel).  Find the presentation angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&phi;</b></span>) on the left, go across to the line, then down to read the effective angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&theta;<sub>e</sub></b></span>).</p>
+
+<div style="text-align: center; margin: 10px 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" style="width: 100%; max-width: 720px; height: auto;" font-family="inherit" font-size="13" role="img" aria-label="Chart of effective angle against presentation angle for single-bevel edge angles from 15 to 45 degrees">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<line x1="70.0" y1="40" x2="70.0" y2="425" stroke="#ccc"/>
+<text x="70.0" y="443" text-anchor="middle">0&#176;</text>
+<line x1="132.0" y1="40" x2="132.0" y2="425" stroke="#eee"/>
+<line x1="194.0" y1="40" x2="194.0" y2="425" stroke="#ccc"/>
+<text x="194.0" y="443" text-anchor="middle">10&#176;</text>
+<line x1="256.0" y1="40" x2="256.0" y2="425" stroke="#eee"/>
+<line x1="318.0" y1="40" x2="318.0" y2="425" stroke="#ccc"/>
+<text x="318.0" y="443" text-anchor="middle">20&#176;</text>
+<line x1="380.0" y1="40" x2="380.0" y2="425" stroke="#eee"/>
+<line x1="442.0" y1="40" x2="442.0" y2="425" stroke="#ccc"/>
+<text x="442.0" y="443" text-anchor="middle">30&#176;</text>
+<line x1="504.0" y1="40" x2="504.0" y2="425" stroke="#eee"/>
+<line x1="566.0" y1="40" x2="566.0" y2="425" stroke="#ccc"/>
+<text x="566.0" y="443" text-anchor="middle">40&#176;</text>
+<line x1="628.0" y1="40" x2="628.0" y2="425" stroke="#eee"/>
+<line x1="690.0" y1="40" x2="690.0" y2="425" stroke="#ccc"/>
+<text x="690.0" y="443" text-anchor="middle">50&#176;</text>
+<line x1="70" y1="425.0" x2="690" y2="425.0" stroke="#ccc"/><text x="62" y="429.0" text-anchor="end">0&#176;</text>
+<line x1="70" y1="348.0" x2="690" y2="348.0" stroke="#ccc"/><text x="62" y="352.0" text-anchor="end">15&#176;</text>
+<line x1="70" y1="271.0" x2="690" y2="271.0" stroke="#ccc"/><text x="62" y="275.0" text-anchor="end">30&#176;</text>
+<line x1="70" y1="194.0" x2="690" y2="194.0" stroke="#ccc"/><text x="62" y="198.0" text-anchor="end">45&#176;</text>
+<line x1="70" y1="117.0" x2="690" y2="117.0" stroke="#ccc"/><text x="62" y="121.0" text-anchor="end">60&#176;</text>
+<line x1="70" y1="40.0" x2="690" y2="40.0" stroke="#ccc"/><text x="62" y="44.0" text-anchor="end">75&#176;</text>
+<text x="380.0" y="470" text-anchor="middle" font-weight="bold">Effective angle (&#952;e)</text>
+<text transform="translate(18,232.5) rotate(-90)" text-anchor="middle" font-weight="bold">Presentation angle (&#966;) of the edge to the cut</text>
+<text x="690" y="26" text-anchor="end">Each line is labelled with its edge angle &#945; (single bevel)</text>
+<polyline points="256.0,425.0 256.0,419.9 255.9,414.7 255.8,409.6 255.6,404.5 255.3,399.3 255.0,394.2 254.7,389.1 254.3,383.9 253.8,378.8 253.3,373.7 252.7,368.5 252.1,363.4 251.4,358.3 250.7,353.1 249.9,348.0 249.1,342.9 248.2,337.7 247.3,332.6 246.3,327.5 245.2,322.3 244.2,317.2 243.0,312.1 241.8,306.9 240.6,301.8 239.3,296.7 237.9,291.5 236.5,286.4 235.1,281.3 233.5,276.1 232.0,271.0 230.4,265.9 228.7,260.7 227.0,255.6 225.3,250.5 223.5,245.3 221.7,240.2 219.8,235.1 217.8,229.9 215.9,224.8 213.8,219.7 211.8,214.5 209.6,209.4 207.5,204.3 205.3,199.1 203.0,194.0 200.7,188.9 198.4,183.7 196.0,178.6 193.6,173.5 191.2,168.3 188.7,163.2 186.2,158.1 183.6,152.9 181.0,147.8 178.3,142.7 175.7,137.5 173.0,132.4 170.2,127.3 167.4,122.1 164.6,117.0 161.8,111.9 158.9,106.7 156.0,101.6 153.1,96.5 150.1,91.3 147.1,86.2 144.1,81.1 141.1,75.9 138.0,70.8 134.9,65.7 131.8,60.5 128.7,55.4 125.5,50.3 122.4,45.1 119.2,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="259.0" y="404.5" font-size="11">15&#176;</text>
+<polyline points="318.0,425.0 318.0,419.9 317.9,414.7 317.7,409.6 317.4,404.5 317.1,399.3 316.7,394.2 316.3,389.1 315.8,383.9 315.2,378.8 314.5,373.7 313.8,368.5 313.0,363.4 312.1,358.3 311.2,353.1 310.2,348.0 309.1,342.9 308.0,337.7 306.8,332.6 305.5,327.5 304.1,322.3 302.7,317.2 301.2,312.1 299.7,306.9 298.1,301.8 296.4,296.7 294.6,291.5 292.8,286.4 290.9,281.3 289.0,276.1 286.9,271.0 284.9,265.9 282.7,260.7 280.5,255.6 278.2,250.5 275.9,245.3 273.5,240.2 271.0,235.1 268.4,229.9 265.8,224.8 263.2,219.7 260.5,214.5 257.7,209.4 254.8,204.3 251.9,199.1 249.0,194.0 245.9,188.9 242.9,183.7 239.7,178.6 236.5,173.5 233.3,168.3 230.0,163.2 226.6,158.1 223.2,152.9 219.7,147.8 216.2,142.7 212.7,137.5 209.0,132.4 205.4,127.3 201.7,122.1 197.9,117.0 194.1,111.9 190.2,106.7 186.3,101.6 182.4,96.5 178.4,91.3 174.4,86.2 170.4,81.1 166.3,75.9 162.1,70.8 158.0,65.7 153.8,60.5 149.6,55.4 145.3,50.3 141.0,45.1 136.7,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="321.0" y="404.5" font-size="11">20&#176;</text>
+<polyline points="380.0,425.0 380.0,419.9 379.8,414.7 379.6,409.6 379.3,404.5 379.0,399.3 378.5,394.2 378.0,389.1 377.3,383.9 376.6,378.8 375.9,373.7 375.0,368.5 374.0,363.4 373.0,358.3 371.9,353.1 370.7,348.0 369.4,342.9 368.0,337.7 366.6,332.6 365.0,327.5 363.4,322.3 361.7,317.2 359.9,312.1 358.1,306.9 356.1,301.8 354.1,296.7 352.0,291.5 349.8,286.4 347.5,281.3 345.1,276.1 342.7,271.0 340.2,265.9 337.5,260.7 334.9,255.6 332.1,250.5 329.2,245.3 326.3,240.2 323.3,235.1 320.2,229.9 317.0,224.8 313.8,219.7 310.4,214.5 307.0,209.4 303.5,204.3 299.9,199.1 296.3,194.0 292.6,188.9 288.8,183.7 284.9,178.6 280.9,173.5 276.9,168.3 272.8,163.2 268.6,158.1 264.4,152.9 260.1,147.8 255.7,142.7 251.2,137.5 246.7,132.4 242.1,127.3 237.5,122.1 232.7,117.0 228.0,111.9 223.1,106.7 218.2,101.6 213.3,96.5 208.2,91.3 203.2,86.2 198.0,81.1 192.9,75.9 187.6,70.8 182.4,65.7 177.0,60.5 171.7,55.4 166.3,50.3 160.8,45.1 155.3,40.0" fill="none" stroke="#5D6532" stroke-width="2.5"/>
+<text x="383.0" y="404.5" font-size="11">25&#176;</text>
+<polyline points="442.0,425.0 442.0,419.9 441.8,414.7 441.6,409.6 441.3,404.5 440.8,399.3 440.3,394.2 439.7,389.1 439.0,383.9 438.2,378.8 437.3,373.7 436.3,368.5 435.2,363.4 434.1,358.3 432.8,353.1 431.4,348.0 430.0,342.9 428.4,337.7 426.8,332.6 425.0,327.5 423.2,322.3 421.2,317.2 419.2,312.1 417.1,306.9 414.8,301.8 412.5,296.7 410.1,291.5 407.6,286.4 404.9,281.3 402.2,276.1 399.4,271.0 396.5,265.9 393.5,260.7 390.4,255.6 387.2,250.5 383.9,245.3 380.5,240.2 377.0,235.1 373.3,229.9 369.6,224.8 365.8,219.7 361.9,214.5 358.0,209.4 353.9,204.3 349.7,199.1 345.4,194.0 341.0,188.9 336.5,183.7 331.9,178.6 327.2,173.5 322.5,168.3 317.6,163.2 312.6,158.1 307.6,152.9 302.4,147.8 297.2,142.7 291.9,137.5 286.4,132.4 280.9,127.3 275.3,122.1 269.7,117.0 263.9,111.9 258.1,106.7 252.1,101.6 246.1,96.5 240.0,91.3 233.9,86.2 227.6,81.1 221.3,75.9 215.0,70.8 208.5,65.7 202.0,60.5 195.4,55.4 188.8,50.3 182.1,45.1 175.4,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="445.0" y="404.5" font-size="11">30&#176;</text>
+<polyline points="504.0,425.0 503.9,419.9 503.8,414.7 503.5,409.6 503.2,404.5 502.7,399.3 502.2,394.2 501.5,389.1 500.7,383.9 499.9,378.8 498.9,373.7 497.8,368.5 496.7,363.4 495.4,358.3 494.0,353.1 492.5,348.0 490.9,342.9 489.2,337.7 487.4,332.6 485.5,327.5 483.5,322.3 481.3,317.2 479.1,312.1 476.8,306.9 474.3,301.8 471.8,296.7 469.1,291.5 466.3,286.4 463.4,281.3 460.4,276.1 457.3,271.0 454.1,265.9 450.7,260.7 447.2,255.6 443.7,250.5 440.0,245.3 436.2,240.2 432.3,235.1 428.2,229.9 424.1,224.8 419.8,219.7 415.4,214.5 410.9,209.4 406.3,204.3 401.5,199.1 396.6,194.0 391.6,188.9 386.5,183.7 381.3,178.6 375.9,173.5 370.5,168.3 364.9,163.2 359.2,158.1 353.3,152.9 347.4,147.8 341.3,142.7 335.1,137.5 328.8,132.4 322.4,127.3 315.9,122.1 309.3,117.0 302.5,111.9 295.6,106.7 288.7,101.6 281.6,96.5 274.4,91.3 267.1,86.2 259.7,81.1 252.3,75.9 244.7,70.8 237.0,65.7 229.2,60.5 221.4,55.4 213.5,50.3 205.5,45.1 197.4,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="507.0" y="404.5" font-size="11">35&#176;</text>
+<polyline points="566.0,425.0 565.9,419.9 565.8,414.7 565.5,409.6 565.1,404.5 564.7,399.3 564.1,394.2 563.4,389.1 562.6,383.9 561.7,378.8 560.7,373.7 559.5,368.5 558.3,363.4 556.9,358.3 555.5,353.1 553.9,348.0 552.2,342.9 550.4,337.7 548.5,332.6 546.5,327.5 544.4,322.3 542.1,317.2 539.7,312.1 537.3,306.9 534.7,301.8 531.9,296.7 529.1,291.5 526.1,286.4 523.0,281.3 519.8,276.1 516.5,271.0 513.0,265.9 509.4,260.7 505.7,255.6 501.8,250.5 497.8,245.3 493.7,240.2 489.5,235.1 485.1,229.9 480.5,224.8 475.9,219.7 471.1,214.5 466.1,209.4 461.1,204.3 455.8,199.1 450.5,194.0 444.9,188.9 439.3,183.7 433.5,178.6 427.5,173.5 421.4,168.3 415.2,163.2 408.8,158.1 402.2,152.9 395.5,147.8 388.7,142.7 381.7,137.5 374.6,132.4 367.3,127.3 359.8,122.1 352.2,117.0 344.5,111.9 336.6,106.7 328.6,101.6 320.4,96.5 312.1,91.3 303.7,86.2 295.1,81.1 286.4,75.9 277.5,70.8 268.6,65.7 259.5,60.5 250.3,55.4 240.9,50.3 231.5,45.1 221.9,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="569.0" y="404.5" font-size="11">40&#176;</text>
+<polyline points="628.0,425.0 627.9,419.9 627.8,414.7 627.5,409.6 627.1,404.5 626.6,399.3 626.0,394.2 625.3,389.1 624.5,383.9 623.6,378.8 622.6,373.7 621.4,368.5 620.2,363.4 618.8,358.3 617.3,353.1 615.7,348.0 614.0,342.9 612.1,337.7 610.2,332.6 608.1,327.5 605.9,322.3 603.6,317.2 601.2,312.1 598.6,306.9 595.9,301.8 593.1,296.7 590.2,291.5 587.1,286.4 583.9,281.3 580.6,276.1 577.1,271.0 573.5,265.9 569.7,260.7 565.8,255.6 561.8,250.5 557.6,245.3 553.3,240.2 548.8,235.1 544.2,229.9 539.4,224.8 534.4,219.7 529.3,214.5 524.1,209.4 518.6,204.3 513.0,199.1 507.3,194.0 501.3,188.9 495.2,183.7 489.0,178.6 482.5,173.5 475.9,168.3 469.1,163.2 462.1,158.1 454.9,152.9 447.5,147.8 440.0,142.7 432.2,137.5 424.3,132.4 416.2,127.3 407.9,122.1 399.4,117.0 390.7,111.9 381.8,106.7 372.8,101.6 363.5,96.5 354.1,91.3 344.5,86.2 334.6,81.1 324.6,75.9 314.5,70.8 304.1,65.7 293.6,60.5 282.9,55.4 272.1,50.3 261.1,45.1 249.9,40.0" fill="none" stroke="#5D6532" stroke-width="1.5"/>
+<text x="631.0" y="404.5" font-size="11">45&#176;</text>
+</svg>
+</div>
+
+<math display="block" style="font-size: 1.3em; margin: 12px 0;">
+  <msub><mi>&theta;</mi><mi>e</mi></msub><mo>=</mo>
+  <msup><mi>tan</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup><mo>&#x2061;</mo>
+  <mrow><mo>(</mo>
+    <mi>tan</mi><mo>&#x2061;</mo><mi>&alpha;</mi>
+    <mo>&middot;</mo>
+    <mi>cos</mi><mo>&#x2061;</mo><mi>&phi;</mi>
+  <mo>)</mo></mrow>
+</math>
+<p>where <span style="color: #5D6532; font: 16px Garamond; "><b>&theta;<sub>e</sub></b></span> is the effective angle, <span style="color: #5D6532; font: 16px Garamond; "><b>&alpha;</b></span> is the edge angle (single bevel) and <span style="color: #5D6532; font: 16px Garamond; "><b>&phi;</b></span> is the presentation angle.  For example, a 30&deg; bevel presented at 45&deg; cuts like a 22.2&deg; bevel.</p>
+
+<table border="1" cellpadding="4" style="border-collapse: collapse; background: #FFFFFF; text-align: center; margin: 10px auto 20px auto;">
+    <caption style="font-weight: bold; padding: 6px;">Effective angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&theta;<sub>e</sub></b></span>)</caption>
+    <tr><th colspan="2" rowspan="2" style="background: #E6E6E6;"></th><th colspan="6">Presentation angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&phi;</b></span>)</th></tr>
+    <tr><th>0&deg;</th><th>15&deg;</th><th>30&deg;</th><th>45&deg;</th><th>60&deg;</th><th>75&deg;</th></tr>
+    <tr><th rowspan="7" style="writing-mode: vertical-rl; transform: rotate(180deg); padding: 8px 4px;">Edge angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&alpha;</b></span>, single bevel)</th><th>15&deg;</th><td>15.0&deg;</td><td>14.5&deg;</td><td>13.1&deg;</td><td>10.7&deg;</td><td>7.6&deg;</td><td>4.0&deg;</td></tr>
+    <tr><th>20&deg;</th><td>20.0&deg;</td><td>19.4&deg;</td><td>17.5&deg;</td><td>14.4&deg;</td><td>10.3&deg;</td><td>5.4&deg;</td></tr>
+    <tr><th>25&deg;</th><td>25.0&deg;</td><td>24.2&deg;</td><td>22.0&deg;</td><td>18.2&deg;</td><td>13.1&deg;</td><td>6.9&deg;</td></tr>
+    <tr><th>30&deg;</th><td>30.0&deg;</td><td>29.1&deg;</td><td>26.6&deg;</td><td>22.2&deg;</td><td>16.1&deg;</td><td>8.5&deg;</td></tr>
+    <tr><th>35&deg;</th><td>35.0&deg;</td><td>34.1&deg;</td><td>31.2&deg;</td><td>26.3&deg;</td><td>19.3&deg;</td><td>10.3&deg;</td></tr>
+    <tr><th>40&deg;</th><td>40.0&deg;</td><td>39.0&deg;</td><td>36.0&deg;</td><td>30.7&deg;</td><td>22.8&deg;</td><td>12.3&deg;</td></tr>
+    <tr><th>45&deg;</th><td>45.0&deg;</td><td>44.0&deg;</td><td>40.9&deg;</td><td>35.3&deg;</td><td>26.6&deg;</td><td>14.5&deg;</td></tr>
+</table>
+<p>Rotating the tool for a shearing cut achieves similar reductions in the effective angle.  In that case, use the angle the edge actually makes to the cut as the presentation angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&phi;</b></span>), which may differ from the skew angle (<span style="color: #5D6532; font: 16px Garamond; "><b>&gamma;</b></span>).</p>
