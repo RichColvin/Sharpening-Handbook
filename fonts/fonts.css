@@ -1,0 +1,44 @@
+/* File: fonts/fonts.css   Version 1.1, 17 December 2026, R. Colvin
+   The Colvin Tools font kit: self-hosted fonts for every site (see README.txt).
+   Link it from each page's <head>, with the path to this folder:
+     <link rel="stylesheet" href="fonts/fonts.css">       (a page at the top of the site)
+     <link rel="stylesheet" href="../fonts/fonts.css">    (a page one folder down)
+   The url()s below are relative to this file, so they work from any page and from file://.
+   A browser downloads a font only when a page uses it, so the product fonts cost nothing on
+   sites that don't use them. */
+
+/* ---------- House fonts (every site) ---------- */
+@font-face { font-family: "Libre Caslon Text"; src: url("LibreCaslonText.woff2") format("woff2");
+             font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url("LibreCaslonText-Italic.woff2") format("woff2");
+             font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Libre Caslon Display"; src: url("LibreCaslonDisplay-Regular.woff2") format("woff2");
+             font-weight: 400; font-style: normal; font-display: swap; }
+
+/* ---------- Sharpening Handbook ---------- */
+@font-face { font-family: "Cinzel"; src: url("Cinzel.woff2") format("woff2");
+             font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("CormorantGaramond.woff2") format("woff2");
+             font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("CormorantGaramond-Italic.woff2") format("woff2");
+             font-weight: 300 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bona Nova"; src: url("BonaNova-Regular.woff2") format("woff2");
+             font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bona Nova"; src: url("BonaNova-Bold.woff2") format("woff2");
+             font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bona Nova"; src: url("BonaNova-Italic.woff2") format("woff2");
+             font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Merienda"; src: url("Merienda.woff2") format("woff2");
+             font-weight: 300 900; font-style: normal; font-display: swap; }
+
+/* ---------- Rosetta (the name, in Libre Baskerville) ---------- */
+@font-face { font-family: "Libre Baskerville"; src: url("LibreBaskerville.ttf") format("truetype");
+             font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Libre Baskerville"; src: url("LibreBaskerville-Italic.ttf") format("truetype");
+             font-weight: 400 700; font-style: italic; font-display: swap; }
+
+/* ---------- Product names in running text ----------
+   Wherever "Rosetta" names the product - headings, links, running text - write it as
+   <span class="rosetta">Rosetta</span>. Not in <title>, code, file names or addresses.
+   .95em makes Baskerville stand the same height as the Caslon round it. */
+.rosetta { font-family: "Libre Baskerville", Baskerville, Georgia, serif; font-size: .95em; }
